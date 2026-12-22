@@ -538,7 +538,7 @@ document.querySelectorAll('a[href]').forEach(a => {
       var neu = document.createElement('span'); neu.className = 'pay__new pay__new--' + (effMode === 'first20' ? 'first30' : effMode);
       var nn = buildNum(fmt(discounted(base, effMode, el))); neu.appendChild(nn.wrap); el.appendChild(neu);
       var lbl = document.createElement('span'); lbl.className = 'pay__lbl pay__lbl--' + (effMode === 'first20' ? 'first30' : effMode);
-      var lblText = { npay: 'N페이 10%', first20: '첫 방문 · Npay 20%', first30: '첫 방문 · Npay 30%' }[effMode];
+      var lblText = { npay: 'N페이 10%', first20: '첫 방문 · Npay 20%', first30: '첫 방문 미지정 금·토·일 30%' }[effMode];
       if (effMode === 'first') lblText = '첫 방문 · Npay ' + firstPctOf(el) + '%';
       lbl.textContent = lblText || ''; el.appendChild(lbl);
       if (doAnim && !reduce) roll(nn.digits, 60); else settle(nn.digits);
